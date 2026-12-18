@@ -1,4 +1,4 @@
-# WebScrapingTool · 拾格 · SHIGE
+# SHIGE · 拾格 · SHIGE
 
 一款跨平台（macOS / Windows）的网页文字与图片采集桌面客户端。
 输入网址即可提取页面**正文文字**与**全部图片**，支持筛选、命名模板、全屏预览，
@@ -7,7 +7,7 @@
 - 作者：©JohnJHZhang
 - GitHub：https://github.com/JohnJHZhang
 - 个人网站：https://johnjhzhang.com
-- 当前版本：**v3.0.0**
+- 当前版本：**v3.0.1**
 
 ---
 
@@ -45,7 +45,7 @@
 > 因此「一键安装」完成的是自动化程度最高的路径——写目录、探测浏览器、带扩展启动浏览器。
 
 ### 版本更新检测与缓存清理
-- 启动后在后台查询 GitHub 最新 Release，**有新版本时在侧栏版本号位置高亮提示**（如 `v3.0.0 → v3.1.0`），点击直达发布页
+- 启动后在后台查询 GitHub 最新 Release，**有新版本时在侧栏版本号位置高亮提示**（如 `v3.0.1 → v3.1.0`），点击直达发布页
 - 关于页提供「检查更新」按钮
 - **修复更新 / 覆盖安装后本地缓存不清除**：版本变化时自动清空 `cache/` 缓存目录并刷新版本标记；从旧版 `WebGrabber` 升级时自动迁移配置（保存目录、语言、主题不丢）并删除旧目录残留
 
@@ -66,8 +66,8 @@
 ## 二、安装与运行
 
 ### 直接使用（推荐）
-- macOS：打开 `SHIGE-3.0.0-macOS-arm64.dmg`，把应用拖入「应用程序」
-- Windows：运行 `SHIGE-3.0.0-windows-x64.exe`
+- macOS：打开 `SHIGE-3.0.1-macOS-arm64.dmg`，把应用拖入「应用程序」
+- Windows：运行 `SHIGE-3.0.1-windows-x64.exe`
 
 ### 从源码运行
 ```bash
@@ -114,7 +114,14 @@ SHIGE/
 
 ---
 
-## 四、v3.0.0 更新说明
+## 四、更新说明
+
+### v3.0.1
+- GitHub 仓库更名为 `JohnJHZhang/SHIGE`（原 `WebScrapingTool`，旧地址自动重定向）
+- 更新检测与关于页的仓库链接同步改为 `https://github.com/JohnJHZhang/SHIGE`
+- 内置浏览器插件版本号同步至 `3.0.1`
+
+### v3.0.0
 
 ### 新增
 - 软件正式更名为 **拾格 · SHIGE**，本地项目目录更名为英文 `SHIGE/`，包名 `shige`

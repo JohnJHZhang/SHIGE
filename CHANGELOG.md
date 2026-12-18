@@ -1,5 +1,18 @@
 # Changelog
 
+## 3.0.1 — 2026-12-18
+
+仓库更名与链接同步版本。
+
+### 变更
+
+- GitHub 仓库更名为 `JohnJHZhang/SHIGE`（原 `WebScrapingTool`，旧地址由 GitHub 自动重定向）
+- `version.py` 中 `__repo_slug__` 改为 `JohnJHZhang/SHIGE`；`updater.py` 的 tags 回退链接改用 `__releases_url__`，不再硬编码仓库名
+- 内置浏览器扩展 `manifest.json` 版本号同步为 `3.0.1`
+- README 标题与仓库链接同步更新
+
+---
+
 ## 3.0.0 — 2026-12-18
 
 品牌升级、简约界面重做与功能增强版本。软件更名为「拾格 · SHIGE」，新增图片筛选、命名模板、

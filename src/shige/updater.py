@@ -14,6 +14,7 @@ import requests
 
 from .version import (
     __latest_release_api__,
+    __releases_url__,
     __tags_api__,
     __version__,
 )
@@ -92,7 +93,7 @@ def check_update(current: str | None = None, timeout: float = 8.0) -> UpdateInfo
         if best:
             info.latest = best.lstrip("v")
             info.has_update = is_newer(info.latest, cur)
-            info.url = f"https://github.com/JohnJHZhang/WebScrapingTool/releases/tag/{best}"
+            info.url = f"{__releases_url__}/tag/{best}"
             return info
 
     info.error = "unreachable"

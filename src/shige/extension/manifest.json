@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "__MSG_ext_name__",
   "short_name": "SHIGE",
-  "version": "3.0.0",
+  "version": "3.0.1",
   "description": "__MSG_ext_desc__",
   "default_locale": "zh_CN",
   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAqXBctzIfsTy/oYlPEeS3Z1zRNt/a/rakNLqoe5B0O6FdJjB7qirxttYR5oLX0pNkLEsplU8mIRSEuBUGdg7YK7RiEYf2qNHRQfInaqNU9+lghZ5JULVpcYzGxsfDBbhexatAYt6Svi1Hg2X4tVJEw1vyG0pfDPP28w4LYp4ALY0MllyGbLTAr0ECvgLkf749bwOviw0zTKpkbBaDepgBd7w3KaU0mczlejtSdgV9Eze1NCVmLGr4fOiAUeYDk4XSuKYBQiEPW/UL4DzmPllXjVKcy8mwPUg9BX/NwXpru5ki4aZqHyXuehUZ6xZoVXPmPUxfUT+UefRW25PzApdrDQIDAQAB",
