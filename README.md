@@ -1,11 +1,12 @@
-# SHIGE · 拾格 · SHIGE
+# 拾格 · SHIGE
 
 一款跨平台（macOS / Windows）的网页文字与图片采集桌面客户端。
 输入网址即可提取页面**正文文字**与**全部图片**，支持筛选、命名模板、全屏预览，
 并内置浏览器插件、GitHub 版本更新检测。
 
 - 作者：©JohnJHZhang
-- GitHub：https://github.com/JohnJHZhang
+- GitHub 仓库：https://github.com/JohnJHZhang/SHIGE
+- 个人主页：https://github.com/JohnJHZhang
 - 个人网站：https://johnjhzhang.com
 - 当前版本：**v3.0.1**
 
