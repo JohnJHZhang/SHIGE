@@ -1,0 +1,14 @@
+{
+  "ext_name": {
+    "message": "SHIGE Collector"
+  },
+  "ext_desc": {
+    "message": "Collect images and text from web pages: current/all tabs, context menu, batch download."
+  },
+  "cmd_grab_all": {
+    "message": "Grab images from all tabs in current window"
+  },
+  "cmd_collect": {
+    "message": "Collect current page to SHIGE"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "ext_name": {
+    "message": "拾格 · SHIGE 采集助手"
+  },
+  "ext_desc": {
+    "message": "网页图片与文字一键采集：当前/所有标签页抓取、右键采集、图片批量下载。"
+  },
+  "cmd_grab_all": {
+    "message": "抓取当前窗口所有标签页图片"
+  },
+  "cmd_collect": {
+    "message": "采集当前页面到拾格"
+  }
+}

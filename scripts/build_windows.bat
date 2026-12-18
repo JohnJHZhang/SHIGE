@@ -1,5 +1,5 @@
 @echo off
-REM Windows 构建脚本  (在 Windows 机器上双击或 cmd 里执行)
+REM Windows 构建脚本（拾格 · SHIGE） (在 Windows 机器上双击或 cmd 里执行)
 REM 用法: scripts\build_windows.bat
 setlocal enabledelayedexpansion
 
@@ -20,28 +20,24 @@ if errorlevel 1 (
     exit /b 1
 )
 
-for /f "delims=" %%v in ('python -c "import sys;sys.path.insert(0,''src'');from webgrabber.version import __version__;print(__version__)"') do set VERSION=%%v
+for /f "delims=" %%v in ('python -c "import sys;sys.path.insert(0,''src'');from shige.version import __version__;print(__version__)"') do set VERSION=%%v
 echo ==^> 版本: %VERSION%
 
-echo ==^> 清理旧产物
-if exist build rmdir /s /q build
-if exist dist rmdir /s /q dist
-
 echo ==^> 打包
-python -m PyInstaller --noconfirm --clean WebGrabber.spec
+python -m PyInstaller --noconfirm SHIGE.spec
 if errorlevel 1 (
     echo !! 打包失败
     exit /b 1
 )
 
-if not exist "dist\WebGrabber.exe" (
+if not exist "dist\SHIGE.exe" (
     echo !! 未找到 exe
     exit /b 1
 )
 
 if not exist 发布包 mkdir 发布包
-copy /y "dist\WebGrabber.exe" "发布包\WebGrabber-%VERSION%-windows-x64.exe" >nul
-echo ==^> 产物: 发布包\WebGrabber-%VERSION%-windows-x64.exe
+copy /y "dist\SHIGE.exe" "发布包\SHIGE-%VERSION%-windows-x64.exe" >nul
+echo ==^> 产物: 发布包\SHIGE-%VERSION%-windows-x64.exe
 
 echo ==^> 完成
 endlocal
